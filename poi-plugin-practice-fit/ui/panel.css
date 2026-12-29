@@ -1,0 +1,48 @@
+.pf-shell{--edge:#8599aa55;--tone:#83a0ae10;--accent:#148d83;display:flex;flex-flow:column;height:100%;font-size:13px;line-height:1.55;overflow:hidden;container-type:inline-size}
+.pf-shell *{box-sizing:border-box;min-width:0}
+.pf-shell .pf-header,.pf-shell .pf-footer{flex:none;padding:10px 14px}
+.pf-shell .pf-header{border-bottom:1px solid var(--edge)}
+.pf-shell .pf-guard{margin-top:7px;font-size:12px;border-radius:6px;background:#13ac991a;border-inline-start:3px solid #159e8d;overflow-wrap:anywhere}
+.pf-shell .pf-guard-risk{background:#e35e4524;border-color:#df5d45}
+.pf-shell .pf-guard-caution{background:#e3a12b22;border-color:#d2982b}
+.pf-shell .pf-guard summary{padding:4px 8px;line-height:1.5}
+.pf-shell .pf-guard-count{display:inline-block;margin-left:8px;color:white;background:#a23429;border-radius:4px;padding:0 5px;white-space:nowrap}
+.pf-shell .pf-guard-body{max-height:170px;overflow:auto;padding:0 8px 7px;white-space:pre-line;font-variant-numeric:tabular-nums}
+.pf-shell .pf-guard-body>*+*{margin-top:5px}
+.pf-shell .pf-guard-ship{font-weight:600}
+.pf-shell .pf-row,.pf-shell .pf-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pf-shell h4{font-size:16px;margin:0;color:inherit;font-weight:650}
+.pf-shell nav,.pf-shell .pf-grid{display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:6px}
+.pf-shell nav{margin-top:9px;padding:3px;border-radius:9px;background:#8095ac22}
+.pf-shell button,.pf-shell select,.pf-shell textarea,.pf-shell input[type=text]{font:inherit;color:inherit;border:1px solid var(--edge);background:var(--tone);padding:6px 8px;border-radius:6px;min-height:33px;width:100%;margin:0;box-shadow:none}
+.pf-shell button{cursor:pointer;line-height:1.4;white-space:normal}
+.pf-shell nav button{border-color:transparent;background:none;padding:5px 2px;min-height:29px}
+.pf-shell button:enabled:hover{background:#0eb29e22;border-color:#19b9aa99}
+.pf-shell button:disabled{opacity:.48;cursor:default}
+.pf-shell button.accent,.pf-shell button[aria-pressed=true]{background:#13ac9925;border-color:#18a495bb;font-weight:600}
+.pf-shell nav button[aria-pressed=true],.pf-shell button.primary{background:#0c776e;color:white;border-color:#0c776e}
+.pf-shell button.primary:enabled:hover,.pf-shell nav button[aria-pressed=true]:hover{background:#08665e}
+.pf-shell button.danger{border-color:#e1806f99;background:#ca55401a}
+.pf-shell button.danger:enabled:hover{background:#ac4236;color:white}
+.pf-shell :focus-visible{outline:2px solid #26afad;outline-offset:1px}
+.pf-shell .pf-body{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-content:start;padding:12px 14px}
+.pf-shell .pf-card{background:var(--tone);border:1px solid var(--edge);padding:12px;border-radius:9px;overflow-wrap:anywhere}
+.pf-shell .pf-card>*+*{margin-top:9px}
+.pf-shell .pf-card strong{font-size:14px}
+.pf-shell .pf-wide{grid-column:1/-1}
+.pf-shell small{display:block;font-size:12px;opacity:.78;line-height:1.55}
+.pf-shell .pf-tag{background:#80a2b324;border-radius:5px;padding:2px 7px;font-size:12px}
+.pf-shell button small{margin:4px 0 0;letter-spacing:.6px}
+.pf-shell .pf-line{font-variant-numeric:tabular-nums;border-top:1px solid var(--edge);margin-top:6px;padding-top:6px;white-space:pre-wrap}
+.pf-shell .warn,.pf-shell .error{background:#e3a12b25;padding:6px;border-radius:4px}
+.pf-shell .error{background:#e35e4529}
+.pf-shell summary{font-weight:600;cursor:pointer}
+.pf-shell textarea,.pf-shell code{display:block;white-space:pre-wrap;font:12px/1.55 Consolas,monospace;color:inherit;background:#8599aa14}
+.pf-shell textarea{min-height:100px;resize:vertical}
+.pf-shell label{display:flex;align-items:center;gap:7px;margin-bottom:0}
+.pf-shell input[type=checkbox]{accent-color:var(--accent);margin:0}
+.pf-shell option{color:CanvasText;background:Canvas}
+.pf-shell .pf-footer{border-top:1px solid var(--edge);background:var(--tone)}
+.pf-shell [role=status]{flex:1 1 155px;overflow-wrap:anywhere;max-height:64px;overflow:auto}
+.pf-shell .pf-actions:not(:empty){flex:0 1 280px}
+@container (max-width:550px){.pf-shell .pf-body{grid-template-columns:1fr;padding:8px}.pf-shell .pf-header,.pf-shell .pf-footer{padding:8px}.pf-shell .pf-actions:not(:empty){flex-basis:100%}.pf-shell .pf-card{padding:9px}.pf-shell button{padding:6px 2px}.pf-shell button strong{font-size:12px}.pf-shell button small{letter-spacing:0}}

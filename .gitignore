@@ -1,0 +1,9 @@
+.fleet-atlas/
+node_modules/
+local.json
+*.db*
+*.sqlite*
+*.log
+.env*
+__pycache__/
+.loadout/

@@ -1,0 +1,7 @@
+{
+  "name": "poi-plugin-focus-mute",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "POI 主窗口失焦时仅静音游戏，返回时遵循原静音设置。可在插件管理中开关。",
+  "poiPlugin": {"name":"失焦静音","title":"失焦静音","icon":"volume-off"}
+}
